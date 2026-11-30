@@ -1,6 +1,7 @@
-function logCurso() {
-   const nome = 'JavaScript';
-   console.log(nome);
+const ativar = document.querySelector('.ativar');
+
+function ativarAoClick(event) {
+   console.log(event.x);
 }
 
-logCurso();
+ativar.addEventListener('click', ativarAoClick); 
