@@ -5,3 +5,11 @@ function ativarAoClick(event) {
 }
 
 ativar.addEventListener('click', ativarAoClick);
+
+let sdja = 'ladmasmd'
+
+const asda = asdasd
+
+function asda() {
+   
+}
