@@ -1,3 +1,12 @@
-.ativo {
-   margin-top: 200px;
+/* .texto {
+   display: none;
+}
+
+.texto.ativar {
+   display: block;
+} */
+
+
+body {
+   height: 3000px;
 }

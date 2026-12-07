@@ -1,15 +1,27 @@
-const ativar = document.querySelector('.ativar');
+// const botao = document.querySelector('.botao');
 
-function ativarAoClick(event) {
-   console.log(event.x);
+// function mostrar() {
+//    const texto = document.querySelector('.texto'); 
+//    texto.classList.toggle('ativar');
+// }
+
+// botao.addEventListener('click', mostrar);
+
+
+const larguraTela = window.innerWidth;
+
+function coordenadaMouse(event) {
+   const coordenadas = {
+      x: event.x,
+      y: event.y
+   };
+   console.log(coordenadas)
 }
 
-ativar.addEventListener('click', ativarAoClick);
+// window.addEventListener('mousemove', coordenadaMouse);
 
-let sdja = 'ladmasmd'
-
-const asda = asdasd
-
-function asda() {
-   
+function scrolls() {
+   console.log(window.scrollY);
 }
+
+window.addEventListener('scroll', scrolls);
