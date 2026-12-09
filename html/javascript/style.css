@@ -7,6 +7,14 @@
 } */
 
 
-body {
-   height: 3000px;
+html {
+   cursor: none;
+}
+
+.container {
+   width: 16px;
+   height: 16px;
+   position: absolute;
+   background: #999;
+   border-radius: 50%;
 }

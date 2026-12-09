@@ -8,20 +8,29 @@
 // botao.addEventListener('click', mostrar);
 
 
-const larguraTela = window.innerWidth;
+// const larguraTela = window.innerWidth;
 
-function coordenadaMouse(event) {
-   const coordenadas = {
-      x: event.x,
-      y: event.y
-   };
-   console.log(coordenadas)
-}
+// function coordenadaMouse(event) {
+//    const coordenadas = {
+//       x: event.x,
+//       y: event.y
+//    };
+//    console.log(coordenadas)
+// }
 
 // window.addEventListener('mousemove', coordenadaMouse);
 
-function scrolls() {
-   console.log(window.scrollY);
+// function scrolls() {
+//    console.log(window.scrollY);
+// }
+
+// window.addEventListener('scroll', scrolls);
+
+const div = document.querySelector('.container');
+
+function propriedade(event) {
+   div.style.top = event.y + 'px';
+   div.style.left = event.x + 'px';
 }
 
-window.addEventListener('scroll', scrolls);
+window.addEventListener('mousemove', propriedade);
